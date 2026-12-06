@@ -1,4 +1,4 @@
-# Apna Bhopal v2 — 3 Spring Boot microservices
+# Apna Bhopal 
 
 ```
 apna-bhopal-v2/
