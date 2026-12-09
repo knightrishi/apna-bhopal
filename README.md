@@ -1,4 +1,4 @@
-# Apna Bhopal v2 — 3 Spring Boot microservices
+# Apna Bhopal 
 
 ```
 apna-bhopal-v2/
@@ -194,6 +194,7 @@ curl -X POST localhost:8081/api/auth/verify-otp -H "Content-Type: application/js
 
 | Contributor | GitHub | Role |
 | :--- | :--- | :--- |
-| **Devendra Singh** | [@dev17040025-collab](https://github.com/dev17040025-collab) | Project Lead / Full-Stack |
+| **Arvind Yadav** | [@arvindyadav2028](https://github.com/arvindyadav2028) | Project Lead / Frontend  |
+| **Devendra Singh** | [@dev17040025-collab](https://github.com/dev17040025-collab) | Backend |
 | **Arpit Sahu** | [@arpitsahu2203](https://github.com/arpitsahu2203) | Testing & Microservices |
 | **Arnav Singh** | [@knightrishi](https://github.com/knightrishi) | Backend |
